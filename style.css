@@ -1,0 +1,71 @@
+.dane{
+    width: 200px;
+    height: 300px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgb(207, 0, 0);
+    background-image: url(картинка.jpg);
+}
+.dane:hover{
+    background-image: url(картинкаа.jpg);
+    box-shadow: 5px 5px 15px blue;
+}
+.dane_title{
+text-align: center;
+}
+.dane_text{
+text-align: center;
+}
+
+.vite{
+    width: 200px;
+    height: 300px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgb(207, 0, 0);
+    background-image: url(картинка.jpg);
+}
+.vite:hover{
+    background-image: url(картинкаа.jpg);
+    box-shadow: 5px 5px 15px blue;
+}
+.vite_title{
+text-align: center;
+}
+.vite_text{
+text-align: center;
+}
+
+.lexe{
+    width: 200px;
+    height: 300px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgb(207, 0, 0);
+    background-image: url(картинка.jpg);
+}
+.lexe:hover{
+    background-image: url(картинкаа.jpg);
+    box-shadow: 5px 5px 15px blue;
+}
+.lexe_title{
+text-align: center;
+}
+.lexe_text{
+text-align: center;
+}
+
+.cane{
+    width: 200px;
+    height: 300px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgb(207, 0, 0);
+    background-image: url(картинка.jpg);
+}
+.cane:hover{
+    background-image: url(картинкаа.jpg);
+    box-shadow: 5px 5px 15px blue;
+}
+.cane_title{
+text-align: center;
+}
+.cane_text{
+text-align: center;
+}
